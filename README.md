@@ -120,6 +120,4 @@ My primary focus is Embedded Systems Engineering, with hands-on experience in Hi
 <img align="center" src="https://github-readme-stats.vercel.app/api?username=madusanka20&show_icons=true&locale=en" alt="madusanka20" />
 </p>
 
-<p>
-<img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=madusanka20" alt="madusanka20" />
-</p>
+
