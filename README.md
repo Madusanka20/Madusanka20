@@ -19,17 +19,17 @@ practical knowledge in IC and VLSI design.
 
 ## About Me
 
-- Experienced in **high-speed, mixed-signal, and multilayer PCB design using Altium Designer**, including sensor interfaces, power management, high-speed digital interfaces, and hardware debugging.
+- Experienced in **high speed, mixed signal, and multilayer PCB design using Altium Designer**, including sensor interfaces, power management, digital interfaces, and hardware debugging.
 
-- Developing embedded firmware using **C/C++**, particularly for **STM32 microcontrollers** and peripheral/device interfacing.
+- Developing embedded firmware using **C/C++**, particularly for **STM32 microcontrollers** and peripheral device interfacing.
 
-- Working with **biomedical signals and sensors**, including **EMG, ECG, EEG, and IMU-based systems**, with an interest in real-time biosignal processing and wearable devices.
+- Working with **biomedical signals and sensors**, including **EMG, ECG, EEG, and IMU based systems**, with an interest in real time biosignal processing and wearable devices.
 
-- Interested in **biomedical electronics, wearable technology, human–computer interaction, and embedded product development**.
+- Interested in **wearable technology, human computer interaction, and embedded product development**.
 
-- Experienced in **circuit design, PCB development, hardware prototyping, and mechanical/enclosure design using SolidWorks**.
+- Experienced in **circuit design, hardware prototyping, and mechanical enclosure design using SolidWorks**.
 
-- Currently exploring **digital IC design, RTL synthesis, and FPGA/ASIC design fundamentals** alongside embedded systems work.
+- Currently exploring **digital IC design, RTL synthesis, and FPGA/ASIC design fundamentals**.
 
 ## Projects
 
