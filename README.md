@@ -1,123 +1,120 @@
-<h1 align="center">Hi 👋, I'm Sahan Madusanka</h1>
+<h1 align="center">Sahan Madusanka</h1>
 
 <h3 align="center">
-Final-year Electronic & Telecommunication Engineering undergraduate at the University of Moratuwa, specializing in Biomedical Engineering. 
-My primary focus is Embedded Systems Engineering, with hands-on experience in High-Speed / Mixed-signal PCB design, firmware development, sensor interfacing, and biomedical/wearable electronics.
+Electronic Engineer specializing in Biomedical
+Engineering and Embedded Systems, with
+hands on experience in Analog/Digital
+electronics, High-Speed/ Mixed Signal PCB
+design, Firmware Development, and
+Wearable Medical Devices, and Human-
+Computer Interaction (HCI) backed by
+practical knowledge in IC and VLSI design.
 </h3>
 
-<p align="left">
-<img src="https://komarev.com/ghpvc/?username=madusanka20&label=Profile%20views&color=0e75b6&style=flat" alt="madusanka20" />
+
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=madusanka20&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
 </p>
 
-* 🛠️ Experienced in **High-Speed / Mixed-Signal & Multilayer PCB Design using Altium Designer**, including sensor interfaces, power management, high-speed digital interfaces, and hardware debugging
+## About Me
 
-* 💻 Developing embedded firmware using **C/C++**, particularly with **STM32 microcontrollers** and peripheral/device interfacing
+- Experienced in **high-speed, mixed-signal, and multilayer PCB design using Altium Designer**, including sensor interfaces, power management, high-speed digital interfaces, and hardware debugging.
 
-* 🧠 Working with **Biomedical Signals and Sensors**, including **EMG, ECG, EEG and IMU-based systems**, with an interest in real-time biosignal processing and wearable devices
+- Developing embedded firmware using **C/C++**, particularly for **STM32 microcontrollers** and peripheral/device interfacing.
 
-* 🔬 Interested in **Biomedical Electronics, Wearable Technology, Human–Computer Interaction, and Embedded Product Development**
+- Working with **biomedical signals and sensors**, including **EMG, ECG, EEG, and IMU-based systems**, with an interest in real-time biosignal processing and wearable devices.
 
-* 📐 Experience with **Circuit Design, PCB Development, Hardware Prototyping and Mechanical/Enclosure Design using SolidWorks**
+- Interested in **biomedical electronics, wearable technology, human–computer interaction, and embedded product development**.
 
-* ⚡ Currently exploring **Digital IC Design, RTL Synthesis and FPGA/ASIC Design fundamentals** alongside my embedded systems work
+- Experienced in **circuit design, PCB development, hardware prototyping, and mechanical/enclosure design using SolidWorks**.
 
+- Currently exploring **digital IC design, RTL synthesis, and FPGA/ASIC design fundamentals** alongside embedded systems work.
 
-* 👨‍💻 All of my projects are available at [My GitHub](https://github.com/Madusanka20)
+## Projects
 
-* 📫 How to reach me: **[smadusankaeng2002@gmail.com](mailto:smadusankaeng2002@gmail.com)**
+All of my projects are available on [GitHub](https://github.com/Madusanka20).
 
-<h3 align="left">Connect with me:</h3>
+## Contact
 
-<p align="left">
-<a href="https://linkedin.com/in/sahan-madusanka" target="blank">
-<img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="sahan-madusanka" height="30" width="40" />
-</a>
-</p>
+- Email: [smadusankaeng2002@gmail.com](mailto:smadusankaeng2002@gmail.com)
+- LinkedIn: [Sahan Madusanka](https://linkedin.com/in/sahan-madusanka)
 
-<h3 align="left">Core Technical Skills:</h3>
+## Core Technical Skills
 
 <p align="left">
 
 <!-- Embedded Systems -->
-
 <a href="https://www.st.com/en/microcontrollers-microprocessors/stm32-32-bit-arm-cortex-mcus.html" target="_blank" rel="noreferrer">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/stm32/stm32-original.svg" alt="stm32" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/stm32/stm32-original.svg" alt="STM32" width="40" height="40" />
 </a>
 
 <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="C" width="40" height="40" />
 </a>
 
 <a href="https://isocpp.org/" target="_blank" rel="noreferrer">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="40" height="40" />
 </a>
 
-<!-- PCB / Hardware -->
-
+<!-- PCB and Hardware -->
 <a href="https://www.altium.com/" target="_blank" rel="noreferrer">
-<img src="https://cdn.worldvectorlogo.com/logos/altium-designer.svg" alt="altium" width="40" height="40"/>
+  <img src="https://cdn.worldvectorlogo.com/logos/altium-designer.svg" alt="Altium Designer" width="40" height="40" />
 </a>
 
 <a href="https://www.ti.com/" target="_blank" rel="noreferrer">
-<img src="https://cdn.worldvectorlogo.com/logos/texas-instruments.svg" alt="texas-instruments" width="40" height="40"/>
+  <img src="https://cdn.worldvectorlogo.com/logos/texas-instruments.svg" alt="Texas Instruments" width="40" height="40" />
 </a>
-<a href="https://www.cadence.com/" target="_blank" rel="noreferrer">
-<img src="https://www.cadence.com/content/dam/cadence-www/global/en_US/images/brand/cadence-logo.svg" alt="cadence" width="40" height="40"/>
-</a>
-<!-- Python / Signal Processing -->
 
+<a href="https://www.cadence.com/" target="_blank" rel="noreferrer">
+  <img src="https://www.cadence.com/content/dam/cadence-www/global/en_US/images/brand/cadence-logo.svg" alt="Cadence" width="40" height="40" />
+</a>
+
+<!-- Python and Signal Processing -->
 <a href="https://www.python.org" target="_blank" rel="noreferrer">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="40" height="40" />
 </a>
 
 <a href="https://www.mathworks.com/" target="_blank" rel="noreferrer">
-<img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png" alt="matlab" width="40" height="40"/>
+  <img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png" alt="MATLAB" width="40" height="40" />
 </a>
 
 <a href="https://numpy.org/" target="_blank" rel="noreferrer">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/numpy/numpy-original.svg" alt="numpy" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/numpy/numpy-original.svg" alt="NumPy" width="40" height="40" />
 </a>
 
 <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg" alt="Pandas" width="40" height="40" />
 </a>
 
 <!-- Tools -->
-
 <a href="https://git-scm.com/" target="_blank" rel="noreferrer">
-<img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/>
+  <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="40" height="40" />
 </a>
 
 <a href="https://www.linux.org/" target="_blank" rel="noreferrer">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="Linux" width="40" height="40" />
 </a>
 
 </p>
 
-<h3 align="left">Areas of Interest:</h3>
+## Areas of Interest
 
-<p align="left">
+- Embedded Systems and Firmware Development  
+- Mixed-Signal and High-Speed PCB Design  
+- Biomedical and Wearable Electronics  
+- Sensor Interfacing and Data Acquisition  
+- Real-Time Biosignal Processing  
+- Hardware–Software Co-Design  
+- Digital IC Design and RTL Fundamentals  
+- Human–Computer Interaction  
 
-🔹 Embedded Systems & Firmware Development
-🔹 Mixed-Signal & High-Speed PCB Design
-🔹 Biomedical & Wearable Electronics
-🔹 Sensor Interfacing & Data Acquisition
-🔹 Real-Time Biosignal Processing
-🔹 Hardware–Software Co-Design
-🔹 Digital IC Design & RTL Fundamentals
-🔹 Human–Computer Interaction
+## GitHub Statistics
 
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=madusanka20&show_icons=true&locale=en&layout=compact" alt="Top languages" />
 </p>
 
-<h3 align="left">GitHub Statistics:</h3>
-
-<p>
-<img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=madusanka20&show_icons=true&locale=en&layout=compact" alt="madusanka20" />
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=madusanka20&show_icons=true&locale=en" alt="GitHub stats" />
 </p>
-
-<p>
-&nbsp;
-<img align="center" src="https://github-readme-stats.vercel.app/api?username=madusanka20&show_icons=true&locale=en" alt="madusanka20" />
-</p>
-
-
