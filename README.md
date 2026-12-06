@@ -109,12 +109,4 @@ All of my projects are available on [GitHub](https://github.com/Madusanka20).
 - Digital IC Design and RTL Fundamentals  
 - Human–Computer Interaction  
 
-## GitHub Statistics
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=madusanka20&show_icons=true&locale=en&layout=compact" alt="Top languages" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=madusanka20&show_icons=true&locale=en" alt="GitHub stats" />
-</p>
